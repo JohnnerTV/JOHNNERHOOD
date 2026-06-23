@@ -1,25 +1,37 @@
-# 🎈 Blank app template
+# Stock Analyzer - Website Version
 
-A simple Streamlit app template for you to modify!
+This is the full website/desktop version of the stock analysis app.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Updated features
 
-### How to run it on your own machine
+- Full Analyzer tab
+- Dedicated Valuation tab
+- Current stock price
+- Wall Street target price
+- Wall Street mean, median, low, and high targets
+- Current market cap vs Wall Street implied market cap
+- App fair-value estimate
+- Valuation multiples
+- Technical analysis
+- Moving averages
+- RSI
+- MACD
+- Plain-English stock takeaway
 
-Prerequisite: install `uv` if you don't already have it.
+## Run locally
 
+```bash
+pip install -r requirements.txt
+streamlit run app.py
 ```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
-```
 
-1. Sync the dependencies
+## Update your live Streamlit website
 
-   ```
-   $ uv sync
-   ```
+Replace the old files in your GitHub repo with these files:
 
-2. Run the app
+- app.py
+- requirements.txt
+- README.md
+- .streamlit/config.toml
 
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+Then commit changes. Streamlit Cloud should redeploy automatically.
